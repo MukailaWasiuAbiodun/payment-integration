@@ -1,0 +1,6 @@
+
+
+paypal:
+  client-id: AXLeU4UQPwEBkHMoQV5uSXFnJo3NODaioKuNRp7LmPg7UC0-uF_0z7uF1otP9vVRsKcshhNfen96et64
+  client-secret: EBmprQa1ab1YtYfKSOliPIWkv5fc2w0bYRAtyI6txjQvwXdmDg---FeSjnvaFsY4soP4GzVq66H908wC
+  mode: sandbox  #sandbox for testing and 'live' for protection
